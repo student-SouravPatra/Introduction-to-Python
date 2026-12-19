@@ -1,4 +1,4 @@
-# Introduction to Python
+# Introduction to Python – Semester V | ADAMAS UNIVERSITY
 
 **Semester 4 · Lab assignments** &nbsp; | &nbsp; [Sourav Patra](https://github.com/student-SouravPatra)
 
@@ -11,8 +11,8 @@ These 17 labs move from Python fundamentals to statistical analysis and visualiz
 Assignments 01–08 use only the Python 3 standard library. With Git and Python installed, run the following commands in a terminal. If your system uses `python3`, substitute it for `python`.
 
 ```bash
-git clone https://github.com/student-SouravPatra/Introduction-to-Python.git
-cd Introduction-to-Python
+git clone https://github.com/student-SouravPatra/Introduction-to-Python-Semester-V-Adamas-University.git
+cd Introduction-to-Python-Semester-V-Adamas-University
 python Assignment-02/01_student_marks.py
 ```
 
@@ -111,4 +111,4 @@ Some files include lab write-ups alongside the code. If Python reports a `Syntax
 - **Question headings** appear on the first line of [Lab 10 matrix operations](./Assignment-10/01_matrix_operations.py) and [Lab 11 SVD and least squares](./Assignment-11/06_svd_lstsq_inverse.py).
 - **Sample output** follows the code in labs 13, 14, 15, 17, and questions 1–2 of lab 18. Keep the `print(...)` statements and remove the pasted results below the program.
 
-[Back to top](#introduction-to-python)
+[Back to top](#introduction-to-python--semester-v--adamas-university)
